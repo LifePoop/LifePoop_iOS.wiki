@@ -49,7 +49,7 @@
 ## Coding Convention
 - 전반적인 컨벤션은 [StyleShare Swift Style Guide](https://github.com/StyleShare/swift-style-guide)를 따르되, 아래 사항만 수정함
   - 최대 줄 길이는 99자까지 허용 -> 120자까지 허용
-  - 클래스와 구조체 내부에서는 self를 명시적으로 사용 -> esacaping closure에서 self를 capture하기 위해 명시하는 경우를 제외하고, 생략할 수 있다면 생략
+  - 클래스와 구조체 내부에서는 self를 명시적으로 사용 -> escaping closure에서 self를 capture하기 위해 명시하는 경우를 제외하고, 생략할 수 있다면 생략
 
 - SwiftLint를 Convention Tool로 사용하며, 아래의 Lint Rule을 따름
 ```
