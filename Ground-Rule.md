@@ -44,5 +44,28 @@
   - 코드 리뷰 및 개선
   - 완료시 dev 브랜치에 merge
 
+<br>
 
+## Coding Convention
+- 전반적인 컨벤션은 [StyleShare Swift Style Guide](https://github.com/StyleShare/swift-style-guide)를 따르며, 일부 사항만 수정함
+  - 최대 줄 길이는 99자 -> 120자까지 허용
+  - 클래스와 구조체 내부에서는 self를 명시적으로 사용 -> esacaping closure에서 self를 capture하기 위해 명시하는 경우를 제외하고, 생략할 수 있다면 생략
 
+- SwiftLint를 Convention Tool로 사용함
+```
+// Lint Rule
+opt_in_rules:
+  - closure_spacing
+  - fatal_error_message
+  - force_unwrapping
+  - implicitly_unwrapped_optional
+  - legacy_multiple
+  - legacy_random
+  - operator_usage_whitespace
+
+disabled_rules:
+  - multiple_closures_with_trailing_closure
+
+indentation: 4
+line_length: 120
+```
