@@ -53,18 +53,40 @@
 
 - SwiftLint를 Convention Tool로 사용하며, 아래의 Lint Rule을 따름
 ```
-opt_in_rules:
-  - closure_spacing
-  - fatal_error_message
-  - force_unwrapping
-  - implicitly_unwrapped_optional
-  - legacy_multiple
-  - legacy_random
-  - operator_usage_whitespace
-
+excluded:
+    - Tuist
+    - Projects/App/Derived
+    - Projects/Common/Derived
+    - Projects/Coordinator/Derived
+    - Projects/Data/Derived
+    - Projects/Domain/Derived
+    - Projects/Presentation/Derived
+    
+identifier_name:
+    min_length:
+        - 2
+    
+function_body_length:
+    - 50
+    - 100
+    
+line_length:
+    - 120
+    - 140
+    
 disabled_rules:
-  - multiple_closures_with_trailing_closure
+    - nesting
+    - control_statement
+    - trailing_whitespace
+    - vertical_whitespace
+    - vertical_parameter_alignment
+    - cyclomatic_complexity
+    - void_function_in_ternary
+    - comment_spacing
+    - function_parameter_count
+    
+opt_in_rules:
+    - empty_string
+    - sorted_imports
 
-indentation: 4
-line_length: 120
 ```
