@@ -5,8 +5,7 @@
 - 브랜치명
   - main(master)
   - dev
-  - feat/이슈번호-작성자명-이슈명
-
+  - 이슈번호-작업명(영문)
 <br>
 
 ## Commit Convention
