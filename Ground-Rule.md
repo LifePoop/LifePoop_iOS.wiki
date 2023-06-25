@@ -47,27 +47,15 @@
 
 ## Coding Convention
 - 전반적인 컨벤션은 [StyleShare Swift Style Guide](https://github.com/StyleShare/swift-style-guide)를 따르되, 아래 사항만 수정함
-  - 최대 줄 길이는 99자까지 허용 -> 120자까지 허용
-  - 클래스와 구조체 내부에서는 self를 명시적으로 사용 -> escaping closure에서 self를 capture하기 위해 명시하는 경우를 제외하고, 생략할 수 있다면 생략
+  - 최대 줄 길이는 99자까지 허용  
+  -> 120자 이상: 경고 수준, 140자 이상: 불가
+  - 클래스와 구조체 내부에서는 self를 명시적으로 사용  
+  -> escaping closure에서 self를 capture하거나, 중복된 이름의 프로퍼티와 구분하기 위해 명시하는 경우를 제외하고, 생략할 수 있다면 생략
 
 - SwiftLint를 Convention Tool로 사용하며, 아래의 Lint Rule을 따름
 ```
 excluded:
     - Tuist
-    - Projects/App/Derived
-    - Projects/Common/Derived
-    - Projects/Coordinator/Derived
-    - Projects/Data/Derived
-    - Projects/Domain/Derived
-    - Projects/Presentation/Derived
-    
-identifier_name:
-    min_length:
-        - 2
-    
-function_body_length:
-    - 50
-    - 100
     
 line_length:
     - 120
@@ -83,9 +71,12 @@ disabled_rules:
     - void_function_in_ternary
     - comment_spacing
     - function_parameter_count
-    
+    - type_name
+    - closure_parameter_position
+    - identifier_name
+    - function_body_length
+
 opt_in_rules:
     - empty_string
     - sorted_imports
-
 ```
